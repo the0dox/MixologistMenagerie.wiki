@@ -13,7 +13,7 @@
    - if invalid: the ingredient is returned to the draggable and is removed
 
 
-```c-sharp
+```cs
     public void OnPickup()
     {
         StopAllCoroutines();
