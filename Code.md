@@ -1,6 +1,6 @@
 #Code Breakdown
 
-[written in c#] (https://learn.microsoft.com/en-us/dotnet/csharp/)
+[written in c-sharp] (https://learn.microsoft.com/en-us/dotnet/csharp/)
 
 ## pseudo code
  - The player drags a draggable object (ingredient basket)
