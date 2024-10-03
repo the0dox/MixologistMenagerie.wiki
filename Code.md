@@ -45,3 +45,4 @@ once dragged has been set to true the item will begin smoothing tracking the mou
         }
     }
 ```
+![image](https://github.com/user-attachments/assets/1fff58a4-1c67-4fd4-93ec-edc1428e04bc)
