@@ -6,4 +6,4 @@
 - The player releases the mouse over an ingredient receiver receiver
 - the ingredient receiver tests if it can take the ingredient
 - if valid the ingredient is deposited and removed
-- if invalid: the ingredient is returned to the draggable and is removed
+ - if invalid: the ingredient is returned to the draggable and is removed
