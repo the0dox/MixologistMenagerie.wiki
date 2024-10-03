@@ -1,0 +1,1 @@
+this is a custom footer. you can place copyright notices etc and appears on every page
