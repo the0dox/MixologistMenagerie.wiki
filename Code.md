@@ -47,6 +47,6 @@ once dragged has been set to true the item will begin smoothing tracking the mou
 ```
 
 
-<img src="https://github.com/user-attachments/assets/1fff58a4-1c67-4fd4-93ec-edc1428e04bc" width="300" height ="300" alignment ="middle">
+<img src="https://github.com/user-attachments/assets/1fff58a4-1c67-4fd4-93ec-edc1428e04bc" width="300" height ="300" img align ="middle">
 
 *pictured: a finished smoothie with the draggable component follows the green cursor with a slight rotation applied to it*
