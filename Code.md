@@ -1,5 +1,6 @@
 # Draggable
 
+
 A simple component that is used for objects the player can drag with their mouse
 
 ## pseudo code
@@ -63,6 +64,8 @@ Objects with Draggable
 
 A behavior specifically for the ingredient baskets where the player can create new ingredients.
 **Boxes have unlimited capacity at the moment**
+
+[File](https://github.com/the0dox/MixologistMenagerie/blob/main/Assets/Alexander/Scripts/BoxBehavior.cs)
 
 ## pseudo code
  - The player drags over an ingredient box
